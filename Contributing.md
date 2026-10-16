@@ -13,6 +13,8 @@ and features.
 | Improve docs | [Writing Docs](Writing-Docs) |
 | Write code | [Development](Development) |
 | Work with AI agents | [AI Collaboration](AI-Collaboration) |
+| Report a security vulnerability | [Security policy](https://github.com/UpstandPlatform/OpenRive/blob/main/SECURITY.md) — use private reporting |
+| Read the community standards | [Code of Conduct](https://github.com/UpstandPlatform/OpenRive/blob/main/CODE_OF_CONDUCT.md) |
 
 ## Quick start for code contributions
 
@@ -71,6 +73,7 @@ changes belong in `packages/db/src/schema.ts`.
   appropriate.
 - **Docs with features.** User-visible changes update the relevant page in `docs/`.
 - Be kind and constructive. Assume good intent.
+- Follow the [Code of Conduct](https://github.com/UpstandPlatform/OpenRive/blob/main/CODE_OF_CONDUCT.md) in all OpenRive community spaces.
 
 ## License
 

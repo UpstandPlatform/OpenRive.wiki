@@ -1,6 +1,8 @@
 <!-- Generated from contribution/README.md by scripts/build-wiki.mjs. Edit the source file, not this page. -->
 
-In-depth guides for people working on OpenRive. New here? Read [Contributing](Contributing) first.
+In-depth guides for people working on OpenRive. New here? Read [Contributing](Contributing) first, along
+with the [Code of Conduct](https://github.com/UpstandPlatform/OpenRive/blob/main/CODE_OF_CONDUCT.md). To report a vulnerability, follow the
+[Security Policy](https://github.com/UpstandPlatform/OpenRive/blob/main/SECURITY.md).
 
 | Guide | What's inside |
 | --- | --- |
